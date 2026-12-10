@@ -225,7 +225,7 @@ eval/ragas_eval.py · eval/questions.json
 
 ## 11. 企业平移（可平移企业）
 
-> 详细版见 [`docs/enterprise-migration.md`](../docs/enterprise-migration.md)（门户内 `/docs/enterprise-migration.md`）。
+> 详细版见 [`docs/enterprise-migration.md`](../../docs/enterprise-migration.md)（门户内 `/docs/enterprise-migration.md`）。
 
 **四层解耦**（替换点明确、主链路不变）：
 

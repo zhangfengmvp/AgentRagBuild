@@ -7,8 +7,15 @@
 .vscode/
 .DS_Store
 
-# CodeBuddy 本地项目数据（本地保留，不纳入版本库）
-.codebuddy/
+# CodeBuddy 本地缓存与会话数据不进 Git；可复用资产保留
+.codebuddy/*
+!.codebuddy/README.md
+!.codebuddy/rules/
+!.codebuddy/skills/
+!.codebuddy/commands/
+!.codebuddy/rules/**
+!.codebuddy/skills/**
+!.codebuddy/commands/**
 
 # Python 缓存
 __pycache__/
